@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ViewPager</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="fragment_t1">1</string>
+
+    <string name="fragment_t2">2</string>
+
+    <string name="fragment_t3">3</string>
+</resources>

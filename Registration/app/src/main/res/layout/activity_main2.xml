@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/regbgthree"
+    tools:context=".MainActivity2">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        tools:ignore="MissingConstraints,UselessParent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Profile Icon -->
+        <ImageView
+            android:id="@+id/imgOut"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/registrationicon"
+            android:contentDescription="Profile Icon"
+            android:layout_marginTop="40dp" />
+
+        <!-- User Details Username -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left|center"
+            android:layout_marginTop="30dp"
+            android:layout_marginLeft="10dp"
+            android:text="Username"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/Username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="^_^"
+            android:textColorHint="@color/Grey"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="24dp" />
+
+        <!-- User Details password-->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left|center"
+            android:layout_marginTop="30dp"
+            android:layout_marginLeft="10dp"
+            android:text="Password"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/Password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="^_^"
+            android:textColorHint="@color/Grey"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="24dp" />
+
+        <!-- User Details Course-->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left|center"
+            android:layout_marginTop="30dp"
+            android:layout_marginLeft="10dp"
+            android:text="Courses"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/Courses"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="^_^"
+            android:textColorHint="@color/Grey"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="24dp" />
+
+        <!-- User Details Gender-->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left|center"
+            android:layout_marginTop="30dp"
+            android:layout_marginLeft="10dp"
+            android:text="Gender"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/Gender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="^_^"
+            android:textColorHint="@color/Grey"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="24dp" />
+
+        <!-- User Details Address-->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left|center"
+            android:layout_marginTop="30dp"
+            android:layout_marginLeft="10dp"
+            android:text="City"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/City"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="50sp"
+            android:hint="^_^"
+            android:textColorHint="@color/Grey"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="24dp" />
+
+    </LinearLayout>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/RegNow"
+        android:layout_width="450dp"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:text="Register Now"
+        android:layout_marginBottom="-5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

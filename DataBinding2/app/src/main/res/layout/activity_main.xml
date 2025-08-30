@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="person"
+            type="com.crestifer.databinding.Person" />
+
+        <variable
+            name="OnClickHandler"
+            type="com.crestifer.databinding.OnClickHandler" />
+    </data>
+
+
+
+<LinearLayout
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtvivone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginTop="150sp"
+        android:text="Android Services" />
+
+    <Button
+        android:id="@+id/btnone"
+        android:layout_width="200sp"
+        android:layout_height="wrap_content"
+        android:text="Play"
+        android:onClick="@{OnClickHandler::onButtonClick}"
+        android:layout_marginLeft="50sp"
+        android:layout_marginTop="20sp"
+        android:textSize="25sp"/>
+
+    <Button
+        android:id="@+id/btntwo"
+        android:layout_width="200sp"
+        android:layout_height="wrap_content"
+        android:text="Pause"
+        android:onClick="@{OnClickHandler::onButtonClick}"
+        android:layout_marginLeft="50sp"
+        android:layout_marginTop="20sp"
+        android:textSize="25sp"/>
+
+</LinearLayout>
+</layout>

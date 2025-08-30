@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Fragment</string>
+    <string name="Home">Home</string>
+    <string name="Service">Service</string>
+    <string name="Career">Career</string>
+    <string name="About">About</string>
+    <string name="Contact">Contact</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="firstfreg">I am Vengeance,</string>
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="secfreg">I am the Night,</string>
+
+<!-- TODO: Remove or change this placeholder text -->
+    <string name="thirdfreg">I am Batman!</string>
+
+</resources>

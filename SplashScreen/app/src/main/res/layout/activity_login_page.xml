@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".LoginPage"
+    android:background="@drawable/bg">
+
+<!--    <ImageView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="100dp"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:layout_marginVertical="30dp"-->
+<!--        android:contentDescription="@string/logo3"-->
+<!--        android:src="@drawable/youtube"/>-->
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:gravity="center"
+        android:text="@string/register_page"
+        android:textColor="@color/white"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="20dp"
+        android:textSize="40sp"
+        android:textStyle="bold"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:ignore="UselessParent">
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+            tools:ignore="UseSwitchCompatOrMaterialXml">
+
+
+
+    <EditText
+        android:id="@+id/inputUsername"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="20dp"
+        android:autofillHints=""
+        android:gravity="center"
+        android:hint="@string/username"
+        android:textColor="@color/white"
+        android:inputType="textAutoComplete"
+        android:textColorHint="@color/white"/>
+
+    <EditText
+        android:id="@+id/inputPassword"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="8dp"
+        android:autofillHints=""
+        android:gravity="center"
+        android:hint="@string/password"
+        android:textColor="@color/white"
+        android:inputType="textPassword"
+        android:textColorHint="@color/white"/>
+
+    <TextView
+        android:id="@+id/password1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_courses"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="bottom"
+        android:paddingStart="50dp"
+        tools:ignore="RtlSymmetry" />
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:rowCount="3"
+        android:columnCount="3"
+        android:layout_gravity="center"
+        android:layout_marginStart="60dp">
+
+        <CheckBox
+            android:id="@+id/cCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/c"
+            android:textStyle="bold"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+        <CheckBox
+            android:id="@+id/cplusCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cplus"
+            android:textStyle="bold"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+        <CheckBox
+            android:id="@+id/htmlCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/html"
+            android:textStyle="bold"
+            android:textColor="@color/white"/>
+
+        <CheckBox
+            android:id="@+id/cssCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/css"
+            android:textStyle="bold"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+        <CheckBox
+            android:id="@+id/javaCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/java"
+            android:textStyle="bold"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+        <CheckBox
+            android:id="@+id/rubyCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ruby"
+            android:textStyle="bold"
+            android:textColor="@color/white"/>
+
+        <CheckBox
+            android:id="@+id/jsCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/js"
+            android:textStyle="bold"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+        <CheckBox
+            android:id="@+id/phpCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/php"
+            android:textStyle="bold"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+        <CheckBox
+            android:id="@+id/pythonCb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/python"
+            android:textStyle="bold"
+            android:textColor="@color/white"/>
+
+    </GridLayout>
+
+    <TextView
+        android:id="@+id/genderSelection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/gender"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="bottom"
+        android:paddingStart="50dp"
+        tools:ignore="RtlSymmetry" />
+
+    <RadioGroup
+        android:id="@+id/genderRadioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginStart="60dp">
+
+        <RadioButton
+            android:id="@+id/radioMale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/male"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+
+        <RadioButton
+            android:id="@+id/radioFemale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/female"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+
+        <RadioButton
+            android:id="@+id/radioOther"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/other"
+            android:layout_marginEnd="30dp"
+            android:textColor="@color/white"/>
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/dob"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/bithdate"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="bottom"
+        android:paddingStart="50dp"
+        tools:ignore="RtlSymmetry" />
+
+            <TextView
+            android:id="@+id/dob_calender"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginHorizontal="60dp"
+            android:autofillHints="08/08/1995"
+            android:hint="@string/select_date"
+            android:gravity="left|center"
+            android:inputType="date"
+            android:background="@drawable/dob_bg"
+            android:textColorHint="@color/white"
+                android:textColor="@color/white"
+            android:paddingHorizontal="20dp"
+            app:drawableEndCompat="@drawable/calendar"
+            tools:ignore="RtlHardcoded,TextViewEdits" />
+
+    <TextView
+        android:id="@+id/city"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/address"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="bottom"
+        android:paddingStart="50dp"
+        tools:ignore="RtlSymmetry" />
+
+        <Spinner
+            android:id="@+id/citySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:paddingStart="20dp"
+            android:layout_marginHorizontal="60dp"
+            android:background="@drawable/dob_bg"
+            android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/upload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/upload_your_photograph"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="bottom"
+        android:paddingStart="50dp"
+        tools:ignore="RtlSymmetry" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="60dp">
+                <TextView
+                    android:id="@+id/upload_img"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_weight="2"
+                    android:text="@string/upload_image"
+                    android:gravity="left|center"
+                    android:background="@drawable/dob_bg"
+                    android:textColor="@color/white"
+                    android:paddingHorizontal="20dp"
+                    app:drawableEndCompat="@drawable/imageupload"
+                    tools:ignore="RtlHardcoded" />
+
+                <ImageView
+                    android:id="@+id/selectedPhotoView"
+                    android:layout_width="50dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="10dp"
+                    android:src="@drawable/baseline_account_box_24"/>
+            </LinearLayout>
+
+    <TextView
+        android:id="@+id/switchBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Declaration"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="bottom"
+        android:paddingStart="50dp"
+        tools:ignore="RtlSymmetry" />
+
+            <Switch
+                android:id="@+id/toggleBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Message"
+                android:layout_marginHorizontal="50dp"
+                android:textColor="@color/white"/>
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginHorizontal="20dp"
+        android:backgroundTint="#f00"
+        android:text="@string/register"
+        android:layout_marginVertical="50dp"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        android:enabled="false"
+        android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    </ScrollView>
+
+
+</LinearLayout>

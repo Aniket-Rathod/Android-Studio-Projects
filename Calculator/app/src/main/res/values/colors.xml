@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="popti">#009688</color>
+    <color name="grey">#585555</color>
+    <color name="yellow">#FFC107</color>
+    <color name="orange">#FF9800</color>
+    <color name="nahimahit">#8600BCD4</color>
+    <color name="bgsplashsrc">#8AC9FE</color>
+</resources>

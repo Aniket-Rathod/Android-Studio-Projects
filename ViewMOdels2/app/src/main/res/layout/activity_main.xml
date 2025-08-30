@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="OnClickHandler"
+            type="com.crestifer.viewmodels2.MyViewModel" />
+
+    </data>
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@{String.valueOf(OnClickHandler.counter)}"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+        <Button
+
+            android:onClick="@{OnClickHandler::onIncrease}"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="30dp"
+            android:text="Increase"
+            android:id="@+id/btninc"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            android:backgroundTint="#E40F0F"/>
+        <Button
+
+            android:onClick="@{OnClickHandler::onDecrease}"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="30dp"
+            android:text="Decrease"
+            android:id="@+id/btndec"
+            android:backgroundTint="#125215"
+            android:textSize="20dp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</layout>

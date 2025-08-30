@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ImplicitIntent"
+    android:paddingVertical="50dp"
+    android:paddingHorizontal="50dp">
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="40sp"
+        android:text="@string/explicit_intent"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/webPageBtn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="@string/open_web_page"
+        android:textSize="25sp"
+        android:drawableEnd="@drawable/click"
+        android:paddingEnd="30dp"
+        android:gravity="center"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        tools:ignore="RtlSymmetry" />
+
+    <Button
+        android:id="@+id/shareBtn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="@string/share_text"
+        android:textSize="25sp"
+        android:drawableEnd="@drawable/click"
+        android:paddingEnd="30dp"
+        android:gravity="center"
+        style="@style/Widget.AppCompat.Button.Colored"
+        tools:ignore="RtlSymmetry" />
+
+    <Button
+        android:id="@+id/phoneBtn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="@string/phone_number"
+        android:textSize="25sp"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:drawableEnd="@drawable/click"
+        android:paddingEnd="30dp"
+        android:gravity="center"
+        tools:ignore="RtlSymmetry" />
+
+    <Button
+        android:id="@+id/mapsBtn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="@string/google_maps_navigation"
+        android:textSize="25sp"
+        android:drawableEnd="@drawable/click"
+        android:paddingEnd="30dp"
+        android:gravity="center"
+        style="@style/Widget.AppCompat.Button.Small"
+        tools:ignore="RtlSymmetry" />
+
+
+
+
+
+</LinearLayout>

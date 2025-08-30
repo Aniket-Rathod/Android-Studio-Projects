@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable
+            name="person"
+            type="com.crestifer.databinding.Person" />
+
+        <variable
+            name="OnClickHandler"
+            type="com.crestifer.databinding.OnClickHandler" />
+    </data>
+
+<LinearLayout
+
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <Button
+        android:onClick="@{OnClickHandler::onButtonClick}"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Who's This Pokimon"
+        android:layout_marginTop="50sp"
+        android:textSize="20sp"/>
+
+    <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+        android:layout_marginTop="100sp"
+      android:text="@{person.name}"
+        android:layout_gravity="center"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10sp"
+        android:text="@{person.email}"
+        android:layout_gravity="center"
+        android:textSize="20sp" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10sp"
+        android:hint="Name"
+        android:text="@={person.name}"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:textSize="20sp" />
+
+  </LinearLayout>
+</layout>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Registration</string>
+    <string name="Username1">Username</string>
+    <string name="Password1">Password</string>
+    <string name="field1">Select Courses</string>
+    <string name="checkbox1">C</string>
+    <string name="checkbox2">CPP</string>
+    <string name="checkbox3">Username</string>
+    <string name="checkbox4">Username</string>
+    <string name="checkbox5">Username</string>
+</resources>
